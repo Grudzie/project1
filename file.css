@@ -1,0 +1,28 @@
+.box{
+background-color: aqua;
+height: 500px;
+width: 500px;
+background-image: url(./img/tablica\ inspiracje\ dom_anna\ zawadzka.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: -150px -50px;
+
+}
+
+.box1{
+    height: 500px;
+    width: 500px;
+    background: radial-gradient(circle, red , blue);
+    opacity: 0.1;
+
+}
+
+.box2{
+    height: 500px;
+    width: 500px;
+    background: linear-gradient(rgb(0, 26, 255, 0.5), rgb(128, 0, 107, 0.5 )),
+    
+   url(./img/tablica\ inspiracje\ dom_anna\ zawadzka.jpg);
+
+    
+}
